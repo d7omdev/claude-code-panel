@@ -1,0 +1,20 @@
+# Runtime state — regenerated per-user
+settings.json
+
+# Claude Code local project settings
+.claude/settings.local.json
+
+# Editor / OS droppings
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+.venv/
+node_modules/
+
+# Build / log artifacts
+*.qslog
+*.log
+reports/
